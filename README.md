@@ -13,7 +13,7 @@
 
 ## 🚀 About Me
 
-I'm an **Aspiring DevOps Engineer** focused on **Cloud, Infrastructure, Automation and Reliability**. I'm building my skills through hands-on labs, troubleshooting, scripting, and real-world DevOps projects while documenting my journey in public.
+I'm an **DevOps Engineer** focused on **Cloud, Infrastructure, Automation and Reliability**. I'm building my skills through hands-on labs, troubleshooting, scripting, and real-world DevOps projects while documenting my journey in public.
 
 - Currently working on **#90DaysOfDevOps**, Linux/Bash automation, cloud labs, and CI/CD practice
 - Building practical skills across Linux, Networking, Git, Python, Docker and AWS 
