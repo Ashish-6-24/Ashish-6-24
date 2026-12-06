@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Ashish Subedi - DevOps Engineer" width="100%" />
+<img src="assests/profile-banner.svg" alt="Ashish Subedi - DevOps Engineer" width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashish%20Subedi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashishsubedi04/)
 [![Gmail](https://img.shields.io/badge/Gmail-Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=subediashish222@gmail.com&su=Hello%20Ashish)
@@ -60,6 +60,10 @@ I'm a **DevOps Engineer/Cloud Engineer** focused on **Cloud, Infrastructure, Aut
 ## 📊 GitHub Statistics
 
 <div align="center">
+
+![Followers](https://img.shields.io/github/followers/Ashish-6-24?style=for-the-badge&logo=github&label=Followers&color=2EA1FF)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAshish-6-24&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=2EA1FF)
+
 <img src="https://streak-stats.demolab.com?user=Ashish-6-24&theme=tokyonight&hide_border=true&mode=weekly" alt="Ashish's GitHub Streak" />
 
 </div>
@@ -84,3 +88,19 @@ Open to **full-time DevOps opportunities**.
 
 ---
 
+## 📫 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashish%20Subedi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashishsubedi04/)
+[![Gmail](https://img.shields.io/badge/Gmail-Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=subediashish222@gmail.com&su=Hello%20Ashish)
+[![GitHub](https://img.shields.io/badge/GitHub-Ashish--6--24-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ashish-6-24)
+[![Explore Projects](https://img.shields.io/badge/Explore_Projects-2EA1FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ashish-6-24/90DaysOfDevOps)
+
+</div>
+
+<div align="center">
+
+⭐ *"Learn → Build → Break → Troubleshoot → Document → Automate"*
+
+</div>
