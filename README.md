@@ -1,11 +1,15 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=2EA1FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ashish+Subedi+%F0%9F%91%8B;Aspiring+DevOps+Engineer;Cloud+%E2%80%A2+Infrastructure+%E2%80%A2+Automation" alt="Typing SVG" />
+<img src="assets/hero.svg" alt="Ashish Subedi - DevOps Engineer" width="100%" />
 
-<br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashish%20Subedi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashishsubedi04/)
+[![Gmail](https://img.shields.io/badge/Gmail-Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=subediashish222@gmail.com&su=Hello%20Ashish)
+[![Explore Projects](https://img.shields.io/badge/Explore_Projects-2EA1FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ashish-6-24/90DaysOfDevOps)
 
-<img src="https://komarev.com/ghpvc/?username=Ashish-6-24&label=Profile%20Views&color=2EA1FF&style=flat" alt="Profile views" />
-<a href="https://github.com/Ashish-6-24/90DaysOfDevOps"><img src="https://img.shields.io/badge/90%20Days%20of%20DevOps-In%20Progress-2EA1FF?style=flat&logo=github" alt="90 Days of DevOps" /></a>
+![Followers](https://img.shields.io/github/followers/Ashish-6-24?style=for-the-badge&logo=github&label=Followers&color=2EA1FF)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAshish-6-24&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=2EA1FF)
+
+[![Profile views](https://komarev.com/ghpvc/?username=Ashish-6-24&label=Profile%20Views&color=2EA1FF&style=flat)](https://github.com/Ashish-6-24)
 
 </div>
 
@@ -13,41 +17,35 @@
 
 ## 🚀 About Me
 
-I'm an **DevOps Engineer** focused on **Cloud, Infrastructure, Automation and Reliability**. I'm building my skills through hands-on labs, troubleshooting, scripting, and real-world DevOps projects while documenting my journey in public.
+I'm a **DevOps Engineer/Cloud Engineer** focused on **Cloud, Infrastructure, Automation and Reliability**. I'm building my skills through hands-on labs, troubleshooting, scripting, and real-world DevOps projects while documenting my journey in public.
 
 - Currently working on **#90DaysOfDevOps**, Linux/Bash automation, cloud labs, and CI/CD practice
-- Building practical skills across Linux, Networking, Git, Python, Docker and AWS 
+- Building practical skills across Linux, Networking, Git, Python, Docker and AWS
 - Currently developing deeper hands-on experience with Terraform, Kubernetes, GitHub Actions, and Observability
 - I enjoy understanding how systems work, how they fail and how to troubleshoot and improve them
 - Actively learning about emerging technologies and best practices
+
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Technical toolkit
 
-### **Languages & Frameworks**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+### Cloud & IaC
 
-</p>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-000000?style=flat&logo=linux&logoColor=white)
 
-### **Cloud & DevOps**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-</p>
+### Containers & delivery
 
-### **Databases & Monitoring**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-</p>
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+### Observability, security & scripting
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
 ---
 
 ## 📌 Featured Projects
-### 🚀 90 Days of DevOps ( Ongoing Progress ) 
+
+### 🚀 90 Days of DevOps ( Ongoing Progress )
 
 > A hands-on DevOps engineering journey focused on **building, breaking, troubleshooting, documenting, and improving systems** from Linux and networking fundamentals toward cloud, automation, CI/CD, and Kubernetes.
 
@@ -58,12 +56,18 @@ I'm an **DevOps Engineer** focused on **Cloud, Infrastructure, Automation and Re
 🔗 [Explore 90 Days of DevOps](https://github.com/Ashish-6-24/90DaysOfDevOps)
 
 ---
-📊 GitHub Statistics
-<table align="center"> <tr> <td width="50%"> <img src="https://github-readme-stats.vercel.app/api?username=Ashish-6-24&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" width="100%" height="180" alt="Ashish's GitHub Stats"/> </td> <td width="50%"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashish-6-24&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" height="180" alt="Ashish's Top Languages"/> </td> </tr> </table> <p align="center"> <img src="https://streak-stats.demolab.com?user=Ashish-6-24&theme=tokyonight&hide_border=true&mode=weekly" width="70%" height="180" alt="Ashish's GitHub Streak"/> </p>
+
+## 📊 GitHub Statistics
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=Ashish-6-24&theme=tokyonight&hide_border=true&mode=weekly" alt="Ashish's GitHub Streak" />
+
+</div>
 
 ---
 
 ## 💼 Open To Immediate Opportunities
+
 I'm interested in opportunities related to:
 
 - Associate DevOps Engineer
@@ -72,23 +76,11 @@ I'm interested in opportunities related to:
 - Cloud Support Engineer
 - Build and Release Engineer
 - Entry-level Platform Engineer
-- Entry-level Infrastructure Engineer 
+- Entry-level Infrastructure Engineer
 
-I'm especially interested in environments where I can contribute to real engineering work, learn from experienced engineers, and grow with the teams. 
+I'm especially interested in environments where I can contribute to real engineering work, learn from experienced engineers, and grow with the teams.
 
 Open to **full-time DevOps opportunities**.
 
 ---
 
-## 📫 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashish%20Subedi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashishsubedi04/)
-[![Email](https://img.shields.io/badge/Email-subediashish222%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subediashish222@gmail.com)
-
-<br/>
-
-⭐ *"Learn → Build → Break → Troubleshoot → Document → Automate"*
-
-</div>
