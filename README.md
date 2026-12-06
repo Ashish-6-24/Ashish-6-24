@@ -87,20 +87,6 @@ I'm especially interested in environments where I can contribute to real enginee
 Open to **full-time DevOps opportunities**.
 
 ---
-
-## 📫 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashish%20Subedi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashishsubedi04/)
-[![Gmail](https://img.shields.io/badge/Gmail-Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=subediashish222@gmail.com&su=Hello%20Ashish)
-[![GitHub](https://img.shields.io/badge/GitHub-Ashish--6--24-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ashish-6-24)
-[![Explore Projects](https://img.shields.io/badge/Explore_Projects-2EA1FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ashish-6-24/90DaysOfDevOps)
-
-</div>
-
-<div align="center">
-
 ⭐ *"Learn → Build → Break → Troubleshoot → Document → Automate"*
 
 </div>
