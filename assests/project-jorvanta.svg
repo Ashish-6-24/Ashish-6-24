@@ -1,0 +1,361 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 810" width="1200" height="810" role="img" aria-labelledby="title desc" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="title">Jorvanta - Cloud-Native Banking &amp; On-Cluster AI on Amazon EKS 1.36</title>
+  <desc id="desc">Animated architecture and metrics showcase for Ashish-6-24/jorvanta: 18/18 Argo CD Healthy, 0 HIGH/CRITICAL CVEs, 3m 7s DevSecOps CI, 99.50% Sloth SLO, 29/29 backend tests. A build flows through four stages, and a self-hosted Ollama LLM runs on the cluster behind a Spring Boot API. Click to open the GitHub repository.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131C31"/>
+      <stop offset="100%" stop-color="#0E1525"/>
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1B1537"/>
+      <stop offset="100%" stop-color="#0E1525"/>
+    </linearGradient>
+    <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="stage1Top" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#0EA5E9"/></linearGradient>
+    <linearGradient id="stage2Top" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#818CF8"/><stop offset="100%" stop-color="#6366F1"/></linearGradient>
+    <linearGradient id="stage3Top" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#059669"/></linearGradient>
+    <linearGradient id="stage4Top" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#D97706"/></linearGradient>
+    <radialGradient id="glowLeft" cx="15%" cy="8%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="88%" cy="14%" r="42%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.32"/>
+    </pattern>
+    <clipPath id="outerClip"><rect x="0" y="0" width="1200" height="810" rx="18"/></clipPath>
+    <marker id="arB" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#38BDF8"/></marker>
+    <marker id="arG" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#10B981"/></marker>
+
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: radar 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      @keyframes radar { 0% { transform: scale(0.8); opacity: 0.9; } 70% { transform: scale(2.4); opacity: 0; } 100% { transform: scale(2.4); opacity: 0; } }
+
+      .live-dot { animation: breathe 2.2s ease-in-out infinite; }
+      @keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+
+      .flow-line { stroke-dasharray: 6 6; animation: dashFlow 1.4s linear infinite; }
+      .flow-thin { stroke-dasharray: 3 4; animation: dashFlow 1.8s linear infinite; }
+      @keyframes dashFlow { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+
+      .cursor-blink { animation: blink 1.1s steps(2, start) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+
+      .cta-btn { transition: opacity 0.2s ease; }
+      a:hover .cta-btn { opacity: 0.92; }
+
+      .accent-shimmer { animation: shimmer 4s ease-in-out infinite; }
+      @keyframes shimmer { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
+
+      /* build passing through each stage: 9s loop, stage lights as the dot reaches it */
+      .lit9 { opacity: 0; animation: lit9 9s ease-in-out infinite; }
+      @keyframes lit9 { 0% { opacity: 0; } 5% { opacity: .17; } 14% { opacity: 0; } 100% { opacity: 0; } }
+
+      .think { animation: think 2.4s ease-in-out infinite; }
+      @keyframes think { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <a href="https://github.com/Ashish-6-24/jorvanta" xlink:href="https://github.com/Ashish-6-24/jorvanta" target="_blank" rel="noopener noreferrer" style="cursor: pointer;">
+    <g clip-path="url(#outerClip)">
+      <!-- Background canvas -->
+      <rect x="0" y="0" width="1200" height="810" fill="url(#bgGrad)"/>
+      <rect x="0" y="0" width="1200" height="810" fill="url(#dotGrid)"/>
+      <rect x="0" y="0" width="1200" height="810" fill="url(#glowLeft)"/>
+      <rect x="0" y="0" width="1200" height="810" fill="url(#glowRight)"/>
+
+      <!-- Top accent bar with a moving shine -->
+      <rect x="0" y="0" width="1200" height="4" fill="url(#topAccent)" class="accent-shimmer"/>
+      <rect y="0" width="200" height="4" fill="url(#shine)">
+        <animate attributeName="x" values="-200;1200" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="0.75" y="0.75" width="1198.5" height="808.5" rx="17.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+      <!-- ================= HEADER ================= -->
+      <g transform="translate(36, 30)">
+        <rect x="0" y="0" width="56" height="56" rx="14" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+        <polygon points="28,11 43,19.5 43,36.5 28,45 13,36.5 13,19.5" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linejoin="round"/>
+        <polygon points="28,18 37,23.2 37,33.6 28,38.8 19,33.6 19,23.2" fill="#38BDF8" fill-opacity="0.18" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round"/>
+        <circle cx="28" cy="28.4" r="3.2" fill="#10B981" class="live-dot"/>
+      </g>
+
+      <text x="108" y="61" class="sans" font-size="30" font-weight="800" fill="#F8FAFC" letter-spacing="-0.6">Jorvanta</text>
+
+      <g transform="translate(254, 38)">
+        <rect x="0" y="0" width="224" height="28" rx="14" fill="#064E3B" fill-opacity="0.55" stroke="#10B981" stroke-opacity="0.65" stroke-width="1"/>
+        <circle cx="16" cy="14" r="4.5" fill="#10B981" class="pulse-ring"/>
+        <circle cx="16" cy="14" r="4" fill="#34D399" class="live-dot"/>
+        <text x="29" y="18.5" class="mono" font-size="11.5" font-weight="700" fill="#6EE7B7" letter-spacing="0.4">LIVE · AMAZON EKS 1.36</text>
+      </g>
+
+      <text x="108" y="86" class="sans" font-size="13" font-weight="500" fill="#94A3B8">Cloud-native banking + on-cluster Ollama AI · GitHub Actions DevSecOps · Terraform · Argo CD · LGTM</text>
+
+      <!-- CTA -->
+      <g class="cta-btn" transform="translate(868, 34)">
+        <rect x="0" y="0" width="296" height="48" rx="12" fill="url(#ctaGrad)"/>
+        <rect x="1" y="1" width="294" height="46" rx="11" fill="#0B1120" fill-opacity="0.14"/>
+        <path transform="translate(18, 13) scale(0.92)" fill="#FFFFFF" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+        <text x="50" y="22" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">Open GitHub Repository</text>
+        <text x="50" y="38" class="mono" font-size="11" font-weight="500" fill="#E0F2FE">Ashish-6-24/jorvanta</text>
+        <text x="266" y="30" class="sans" font-size="18" font-weight="700" fill="#FFFFFF">↗</text>
+      </g>
+
+      <line x1="36" y1="106" x2="1164" y2="106" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- ================= ROW 1: KPI CARDS ================= -->
+      <g transform="translate(36, 122)">
+        <rect x="0" y="0" width="214" height="92" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect x="0" y="0" width="214" height="3" rx="1.5" fill="#10B981"/>
+        <text x="16" y="25" class="mono" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">GITOPS SYNC</text>
+        <text x="16" y="58" class="sans" font-size="27" font-weight="800" fill="#34D399">18/18</text>
+        <text x="104" y="56" class="sans" font-size="12.5" font-weight="700" fill="#A7F3D0">Healthy</text>
+        <text x="16" y="79" class="sans" font-size="11" fill="#94A3B8">Argo CD v3.6.6 · Waves -3 to 1</text>
+      </g>
+      <g transform="translate(264, 122)">
+        <rect x="0" y="0" width="214" height="92" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect x="0" y="0" width="214" height="3" rx="1.5" fill="#10B981"/>
+        <text x="16" y="25" class="mono" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">CONTAINER CVES</text>
+        <text x="16" y="58" class="sans" font-size="27" font-weight="800" fill="#34D399">0</text>
+        <text x="42" y="56" class="sans" font-size="12.5" font-weight="700" fill="#A7F3D0">HIGH / CRIT</text>
+        <text x="16" y="79" class="sans" font-size="11" fill="#94A3B8">Down from 38 · Trivy + Cosign</text>
+      </g>
+      <g transform="translate(492, 122)">
+        <rect x="0" y="0" width="214" height="92" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect x="0" y="0" width="214" height="3" rx="1.5" fill="#38BDF8"/>
+        <text x="16" y="25" class="mono" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">CI TO DIGEST BUMP</text>
+        <text x="16" y="58" class="sans" font-size="27" font-weight="800" fill="#38BDF8">3m 7s</text>
+        <text x="114" y="56" class="sans" font-size="12.5" font-weight="700" fill="#BAE6FD">8 Gates</text>
+        <text x="16" y="79" class="sans" font-size="11" fill="#94A3B8">2m 23s CI · @sha256 auto-bump</text>
+      </g>
+      <g transform="translate(720, 122)">
+        <rect x="0" y="0" width="214" height="92" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect x="0" y="0" width="214" height="3" rx="1.5" fill="#818CF8"/>
+        <text x="16" y="25" class="mono" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">AVAILABILITY SLO</text>
+        <text x="16" y="58" class="sans" font-size="26" font-weight="800" fill="#A5B4FC">99.50%</text>
+        <text x="132" y="56" class="sans" font-size="11.5" font-weight="700" fill="#C7D2FE">100% Left</text>
+        <text x="16" y="79" class="sans" font-size="11" fill="#94A3B8">Sloth multi-window burn rates</text>
+      </g>
+      <g transform="translate(948, 122)">
+        <rect x="0" y="0" width="216" height="92" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect x="0" y="0" width="216" height="3" rx="1.5" fill="#F59E0B"/>
+        <text x="16" y="25" class="mono" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">BACKEND TESTS</text>
+        <text x="16" y="58" class="sans" font-size="27" font-weight="800" fill="#FBBF24">29/29</text>
+        <text x="112" y="56" class="sans" font-size="12" font-weight="700" fill="#FDE68A">Flyway/H2</text>
+        <text x="16" y="79" class="sans" font-size="11" fill="#94A3B8">Java 21 · Spring Boot 4.2.0</text>
+      </g>
+
+      <!-- ================= ROW 2: 4-STAGE PIPELINE ================= -->
+      <text x="36" y="246" class="mono" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="1.2">PRODUCTION ARCHITECTURE · FOUR ISOLATED STAGES</text>
+
+      <g stroke-width="2" fill="none">
+        <line x1="296" y1="336" x2="328" y2="336" stroke="#38BDF8" class="flow-line"/>
+        <polygon points="326,331 334,336 326,341" fill="#38BDF8"/>
+        <line x1="588" y1="336" x2="620" y2="336" stroke="#818CF8" class="flow-line"/>
+        <polygon points="618,331 626,336 618,341" fill="#818CF8"/>
+        <line x1="880" y1="336" x2="912" y2="336" stroke="#10B981" class="flow-line"/>
+        <polygon points="910,331 918,336 910,341" fill="#10B981"/>
+      </g>
+
+      <!-- a build travelling through the stages (passes behind the cards) -->
+      <circle r="5" cy="336" fill="#7DD3FC">
+        <animate attributeName="cx" values="36;1164" dur="9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.03;0.97;1" dur="9s" repeatCount="indefinite"/>
+      </circle>
+
+      <g transform="translate(36, 260)">
+        <rect x="0" y="0" width="260" height="154" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect class="lit9" style="animation-delay:.6s" x="0" y="0" width="260" height="154" rx="12" fill="#38BDF8"/>
+        <rect x="0" y="0" width="260" height="4" rx="2" fill="url(#stage1Top)"/>
+        <text x="16" y="26" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">01 · BUILD &amp; SHIP CI/CD</text>
+        <text x="16" y="48" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">GitHub Actions DevSecOps</text>
+        <text x="16" y="72" class="sans" font-size="11.5" fill="#CBD5E1">• Gitleaks, Semgrep &amp; Checkstyle</text>
+        <text x="16" y="94" class="sans" font-size="11.5" fill="#CBD5E1">• Maven/Sonar, kubeconform, Hadolint</text>
+        <text x="16" y="116" class="sans" font-size="11.5" fill="#CBD5E1">• Trivy scan + Keyless Cosign signing</text>
+        <text x="16" y="138" class="sans" font-size="11.5" fill="#CBD5E1">• SHA-pinned actions · @sha256 bump</text>
+      </g>
+
+      <g transform="translate(328, 260)">
+        <rect x="0" y="0" width="260" height="154" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect class="lit9" style="animation-delay:2.97s" x="0" y="0" width="260" height="154" rx="12" fill="#818CF8"/>
+        <rect x="0" y="0" width="260" height="4" rx="2" fill="url(#stage2Top)"/>
+        <text x="16" y="26" class="mono" font-size="10.5" font-weight="700" fill="#818CF8">02 · CLOUD PLATFORM (IaC)</text>
+        <text x="16" y="48" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">Terraform + Amazon EKS 1.36</text>
+        <text x="16" y="72" class="sans" font-size="11.5" fill="#CBD5E1">• Terraform ≥ 1.11.0 (native S3 lock)</text>
+        <text x="16" y="94" class="sans" font-size="11.5" fill="#CBD5E1">• 3-AZ 10.0.0.0/16 VPC (private nodes)</text>
+        <text x="16" y="116" class="sans" font-size="11.5" fill="#CBD5E1">• EKS 1.36 Spot + /32 admin_cidr</text>
+        <text x="16" y="138" class="sans" font-size="11.5" fill="#CBD5E1">• IAM Pod Identity + Secrets Manager</text>
+      </g>
+
+      <g transform="translate(620, 260)">
+        <rect x="0" y="0" width="260" height="154" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect class="lit9" style="animation-delay:5.3s" x="0" y="0" width="260" height="154" rx="12" fill="#10B981"/>
+        <rect x="0" y="0" width="260" height="4" rx="2" fill="url(#stage3Top)"/>
+        <text x="16" y="26" class="mono" font-size="10.5" font-weight="700" fill="#34D399">03 · GITOPS &amp; EKS RUNTIME</text>
+        <text x="16" y="48" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">Argo CD + Progressive Delivery</text>
+        <text x="16" y="72" class="sans" font-size="11.5" fill="#CBD5E1">• AWS NLB + Envoy Gateway v1.2.4</text>
+        <text x="16" y="94" class="sans" font-size="11.5" fill="#CBD5E1">• Argo Rollouts 2.44.0 canary weights</text>
+        <text x="16" y="116" class="sans" font-size="11.5" fill="#CBD5E1">• Spring Boot 4.2 · MySQL 8.4 (TLS)</text>
+        <text x="16" y="138" class="sans" font-size="11.5" fill="#CBD5E1">• Ollama 0.5.7 (tinyllama) · Kyverno</text>
+      </g>
+
+      <g transform="translate(912, 260)">
+        <rect x="0" y="0" width="252" height="154" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect class="lit9" style="animation-delay:7.6s" x="0" y="0" width="252" height="154" rx="12" fill="#F59E0B"/>
+        <rect x="0" y="0" width="252" height="4" rx="2" fill="url(#stage4Top)"/>
+        <text x="16" y="26" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24">04 · LGTM OBSERVABILITY</text>
+        <text x="16" y="48" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">Metrics, Logs, Traces &amp; SLOs</text>
+        <text x="16" y="72" class="sans" font-size="11.5" fill="#CBD5E1">• kube-prometheus 96.2 + Sloth SLOs</text>
+        <text x="16" y="94" class="sans" font-size="11.5" fill="#CBD5E1">• Grafana Alloy 1.16.1 → Loki 22.0.1</text>
+        <text x="16" y="116" class="sans" font-size="11.5" fill="#CBD5E1">• OTel 0.184.3 → Tempo 3.2.2 traces</text>
+        <text x="16" y="138" class="sans" font-size="11.5" fill="#CBD5E1">• 1–36 ms SQL spans (probes filtered)</text>
+      </g>
+
+      <!-- ================= ROW 3: ON-CLUSTER AI (new) ================= -->
+      <text x="36" y="446" class="mono" font-size="11.5" font-weight="700" fill="#A78BFA" letter-spacing="1.2">ON-CLUSTER AI · SELF-HOSTED LLM RUNNING INSIDE THE EKS CLUSTER</text>
+
+      <g transform="translate(36, 460)">
+        <rect x="0" y="0" width="1128" height="110" rx="12" fill="url(#aiGrad)" stroke="#312E81" stroke-width="1.2"/>
+        <rect x="0" y="0" width="1128" height="3" rx="1.5" fill="#A78BFA"/>
+
+        <!-- neural network mark -->
+        <g stroke="#A78BFA" stroke-width="1" stroke-opacity=".45" fill="none" class="flow-thin">
+          <line x1="30" y1="30" x2="62" y2="22"/><line x1="30" y1="30" x2="62" y2="44"/><line x1="30" y1="30" x2="62" y2="66"/><line x1="30" y1="30" x2="62" y2="88"/>
+          <line x1="30" y1="55" x2="62" y2="22"/><line x1="30" y1="55" x2="62" y2="44"/><line x1="30" y1="55" x2="62" y2="66"/><line x1="30" y1="55" x2="62" y2="88"/>
+          <line x1="30" y1="80" x2="62" y2="22"/><line x1="30" y1="80" x2="62" y2="44"/><line x1="30" y1="80" x2="62" y2="66"/><line x1="30" y1="80" x2="62" y2="88"/>
+          <line x1="62" y1="22" x2="94" y2="38"/><line x1="62" y1="22" x2="94" y2="72"/>
+          <line x1="62" y1="44" x2="94" y2="38"/><line x1="62" y1="44" x2="94" y2="72"/>
+          <line x1="62" y1="66" x2="94" y2="38"/><line x1="62" y1="66" x2="94" y2="72"/>
+          <line x1="62" y1="88" x2="94" y2="38"/><line x1="62" y1="88" x2="94" y2="72"/>
+        </g>
+        <g fill="#A78BFA">
+          <circle class="think" style="animation-delay:0s" cx="30" cy="30" r="4.5"/>
+          <circle class="think" style="animation-delay:.4s" cx="30" cy="55" r="4.5"/>
+          <circle class="think" style="animation-delay:.8s" cx="30" cy="80" r="4.5"/>
+          <circle class="think" style="animation-delay:.5s" cx="62" cy="22" r="4.5"/>
+          <circle class="think" style="animation-delay:.9s" cx="62" cy="44" r="4.5"/>
+          <circle class="think" style="animation-delay:1.3s" cx="62" cy="66" r="4.5"/>
+          <circle class="think" style="animation-delay:1.7s" cx="62" cy="88" r="4.5"/>
+          <circle class="think" style="animation-delay:1.5s" cx="94" cy="38" r="5.5" fill="#DDD6FE"/>
+          <circle class="think" style="animation-delay:1.9s" cx="94" cy="72" r="5.5" fill="#DDD6FE"/>
+        </g>
+
+        <!-- description -->
+        <text x="130" y="34" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">Self-hosted LLM, running next to the banking backend</text>
+        <text x="130" y="56" class="sans" font-size="11.5" fill="#CBD5E1">Ollama 0.5.7 serving tinyllama inside Amazon EKS 1.36</text>
+        <text x="130" y="74" class="sans" font-size="11.5" fill="#CBD5E1">Deployed by Argo CD GitOps with the rest of the platform</text>
+        <text x="130" y="92" class="sans" font-size="11.5" fill="#94A3B8">Observable end to end with the LGTM stack</text>
+
+        <!-- request flow -->
+        <g>
+          <rect x="530" y="29" width="96" height="52" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity=".7"/>
+          <text x="578" y="52" class="sans" font-size="12.5" font-weight="700" text-anchor="middle" fill="#F8FAFC">React UI</text>
+          <text x="578" y="68" class="sans" font-size="10.5" text-anchor="middle" fill="#94A3B8">Customer app</text>
+
+          <rect x="670" y="29" width="124" height="52" rx="10" fill="#0F172A" stroke="#818CF8" stroke-opacity=".7"/>
+          <text x="732" y="52" class="sans" font-size="12.5" font-weight="700" text-anchor="middle" fill="#F8FAFC">Envoy Gateway</text>
+          <text x="732" y="68" class="sans" font-size="10.5" text-anchor="middle" fill="#94A3B8">AWS NLB</text>
+
+          <rect x="838" y="29" width="124" height="52" rx="10" fill="#0F172A" stroke="#10B981" stroke-opacity=".7"/>
+          <text x="900" y="52" class="sans" font-size="12.5" font-weight="700" text-anchor="middle" fill="#F8FAFC">Spring Boot API</text>
+          <text x="900" y="68" class="sans" font-size="10.5" text-anchor="middle" fill="#94A3B8">Java 21</text>
+
+          <rect x="1006" y="29" width="100" height="52" rx="10" fill="#1B1537" stroke="#A78BFA"/>
+          <text x="1056" y="52" class="sans" font-size="12.5" font-weight="700" text-anchor="middle" fill="#F8FAFC">Ollama LLM</text>
+          <text x="1056" y="68" class="sans" font-size="10.5" text-anchor="middle" fill="#C4B5FD">tinyllama</text>
+        </g>
+        <g fill="none" stroke-width="2">
+          <line class="flow-line" stroke="#38BDF8" x1="628" y1="45" x2="668" y2="45" marker-end="url(#arB)"/>
+          <line class="flow-line" stroke="#10B981" x1="668" y1="65" x2="628" y2="65" marker-end="url(#arG)"/>
+          <line class="flow-line" stroke="#38BDF8" x1="796" y1="45" x2="836" y2="45" marker-end="url(#arB)"/>
+          <line class="flow-line" stroke="#10B981" x1="836" y1="65" x2="796" y2="65" marker-end="url(#arG)"/>
+          <line class="flow-line" stroke="#38BDF8" x1="964" y1="45" x2="1004" y2="45" marker-end="url(#arB)"/>
+          <line class="flow-line" stroke="#10B981" x1="1004" y1="65" x2="964" y2="65" marker-end="url(#arG)"/>
+        </g>
+        <!-- request (blue) and response (green) packets -->
+        <circle r="3.5" fill="#7DD3FC"><animateMotion path="M628,45 L668,45" dur="1.8s" repeatCount="indefinite"/></circle>
+        <circle r="3.5" fill="#7DD3FC"><animateMotion path="M796,45 L836,45" dur="1.8s" begin=".45s" repeatCount="indefinite"/></circle>
+        <circle r="3.5" fill="#7DD3FC"><animateMotion path="M964,45 L1004,45" dur="1.8s" begin=".9s" repeatCount="indefinite"/></circle>
+        <circle r="3.5" fill="#6EE7B7"><animateMotion path="M1004,65 L964,65" dur="1.8s" begin="1.35s" repeatCount="indefinite"/></circle>
+        <circle r="3.5" fill="#6EE7B7"><animateMotion path="M836,65 L796,65" dur="1.8s" begin="1.8s" repeatCount="indefinite"/></circle>
+        <circle r="3.5" fill="#6EE7B7"><animateMotion path="M668,65 L628,65" dur="1.8s" begin="2.25s" repeatCount="indefinite"/></circle>
+        <text x="530" y="102" class="mono" font-size="10" fill="#64748B">request</text>
+        <circle cx="520" cy="99" r="3" fill="#38BDF8"/>
+        <circle cx="592" cy="99" r="3" fill="#10B981"/>
+        <text x="602" y="102" class="mono" font-size="10" fill="#64748B">response</text>
+      </g>
+
+      <!-- ================= ROW 4: ENGINEERING IMPACT ================= -->
+      <text x="36" y="598" class="mono" font-size="11.5" font-weight="700" fill="#94A3B8" letter-spacing="1.2">OPERATIONAL STRESS &amp; VERIFIED ENGINEERING IMPACT (LIVE EKS RUNS)</text>
+
+      <g transform="translate(36, 612)">
+        <rect x="0" y="0" width="364" height="122" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+        <rect x="14" y="14" width="124" height="22" rx="6" fill="#064E3B" fill-opacity="0.65" stroke="#10B981" stroke-opacity="0.5"/>
+        <text x="24" y="29" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">38 → 0 HIGH/CRIT</text>
+        <text x="14" y="56" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Hardened DevSecOps Supply Chain</text>
+        <text x="14" y="77" class="sans" font-size="11.5" fill="#CBD5E1">Upgraded Spring Boot 3.4.13 → 4.2.0 to clear 38 CVEs,</text>
+        <text x="14" y="95" class="sans" font-size="11.5" fill="#CBD5E1">added Maven 429 retry backoff, and replaced expired PAT</text>
+        <text x="14" y="112" class="sans" font-size="11.5" fill="#94A3B8">with job-scoped github.token for 2m 23s CI &amp; digest bumps.</text>
+      </g>
+      <g transform="translate(418, 612)">
+        <rect x="0" y="0" width="364" height="122" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+        <rect x="14" y="14" width="144" height="22" rx="6" fill="#1E1B4B" fill-opacity="0.8" stroke="#818CF8" stroke-opacity="0.5"/>
+        <text x="24" y="29" class="mono" font-size="10.5" font-weight="700" fill="#C7D2FE">18/18 CLEAN BOOT</text>
+        <text x="14" y="56" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Deterministic GitOps &amp; Canary Rollouts</text>
+        <text x="14" y="77" class="sans" font-size="11.5" fill="#CBD5E1">Ordered Envoy Gateway (Wave -3) before cert-manager</text>
+        <text x="14" y="95" class="sans" font-size="11.5" fill="#CBD5E1">(Wave -2) with EnvoyProxy AWS NLB binding; verified</text>
+        <text x="14" y="112" class="sans" font-size="11.5" fill="#94A3B8">Argo Rollouts 2/2 Available &amp; Successful AnalysisRun.</text>
+      </g>
+      <g transform="translate(800, 612)">
+        <rect x="0" y="0" width="364" height="122" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+        <rect x="14" y="14" width="146" height="22" rx="6" fill="#451A03" fill-opacity="0.7" stroke="#F59E0B" stroke-opacity="0.5"/>
+        <text x="24" y="29" class="mono" font-size="10.5" font-weight="700" fill="#FDE68A">1–36 ms CLEAN OTLP</text>
+        <text x="14" y="56" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">Signal-Clean LGTM &amp; ESO Secrets</text>
+        <text x="14" y="77" class="sans" font-size="11.5" fill="#CBD5E1">Eliminated Grafana secret crash loops via ESO 2.8.0 (v1)</text>
+        <text x="14" y="95" class="sans" font-size="11.5" fill="#CBD5E1">and filtered 10s /actuator/* probe noise via OTTL in</text>
+        <text x="14" y="112" class="sans" font-size="11.5" fill="#94A3B8">OTel Collector so Tempo captures real banking/SQL spans.</text>
+      </g>
+
+      <!-- ================= TELEMETRY TICKER ================= -->
+      <g transform="translate(36, 752)">
+        <rect x="0" y="0" width="1128" height="46" rx="10" fill="#060A12" stroke="#1E293B" stroke-width="1.2"/>
+        <circle cx="20" cy="23" r="4" fill="#10B981" class="live-dot"/>
+        <text x="34" y="27" class="mono" font-size="12" font-weight="600" fill="#38BDF8">$</text>
+        <text x="48" y="27" class="mono" font-size="12" fill="#E2E8F0">kubectl -n argocd get apps</text>
+        <text x="248" y="27" class="mono" font-size="12" fill="#475569">▸</text>
+        <text x="266" y="27" class="mono" font-size="12" font-weight="700" fill="#34D399">18/18 Healthy</text>
+        <text x="372" y="27" class="mono" font-size="12" fill="#475569">│</text>
+        <text x="388" y="27" class="mono" font-size="12" fill="#CBD5E1">rollout/backend 2/2 (100% stable)</text>
+        <text x="646" y="27" class="mono" font-size="12" fill="#475569">│</text>
+        <text x="662" y="27" class="mono" font-size="12" fill="#A5B4FC">SLO 99.50%</text>
+        <rect x="744" y="16" width="7" height="14" rx="1" fill="#38BDF8" class="cursor-blink"/>
+        <text x="1112" y="27" text-anchor="end" class="sans" font-size="11.5" font-weight="600" fill="#94A3B8">MIT License · Click anywhere to view repo &amp; live EKS proof ↗</text>
+      </g>
+    </g>
+  </a>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5N2EwOTE4Mi04MjM1LTQxMjctYWYzZi1jNzFlMmU4MTQ2MmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGntXFnDaXNeenWRvRuffpUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1MzNiMGE5Mi1iMTAwLTRiODEtOGQ2Ni0yN2Y4NzE1YmI2MzlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoqIeRXmgmivfSe3afmcKMawAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggbHK21UvelXxSb7jdZXD6BoytWHj/g/VL1KYYb6mIpxWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPLYXeUf1DJJCBJG1OaUb6AAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGzkXeJdqVCwF3TwopqfEjBxo6eAx7U9QPjR9GTjITX2ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GXIfZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk3YTA5MTgyLTgyMzUtNDEyNy1hZjNmLWM3MWUyZTgxNDYyZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZlZDM0NGQ3LTZjYzItNDBiZS1iMGUwLTUzY2NmZDI0YTA3YnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBscrbVS96VfFJvuN1lcPoGjK1YeP+D9UvUphhvqYinFaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggBlhz0jLvxXaQNT8G9oNQKWigyY3XO3m00SttfpllLl2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggek9ZqHfqpGjCQxqYpmByuvqIrNZe9mnaqQYH/3oD0d50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQB/eDfgeu1e2v5oaqMvOmNjq4FsVCeLr/7MTzmdwu8Q1A2JyHvWSImQuGjDshRki1bm91jPhkNpiwOLmQf7xF6s=</c2pa:manifest></metadata></svg>

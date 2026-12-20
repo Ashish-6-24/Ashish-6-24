@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 412" width="1200" height="412" role="img" aria-labelledby="title desc" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="title">Terraform AWS Multi-Environment Infrastructure - Hiring Manager Showcase</title>
+  <desc id="desc">Animated showcase for Ashish-6-24/terraform-aws-multi-env-infrastructure: dev, stg and prod Terraform workspaces, 3 reusable AWS modules (EC2, S3, DynamoDB), encrypted S3 backend with native lockfile, and a GitHub Actions CI flow of fmt, init, validate, terraform test and plan-only. Click to open the GitHub repository.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131C31"/>
+      <stop offset="100%" stop-color="#0E1525"/>
+    </linearGradient>
+    <linearGradient id="ctaGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="14%" cy="12%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="88%" cy="20%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.32"/>
+    </pattern>
+    <clipPath id="outerClip"><rect x="0" y="0" width="1200" height="412" rx="18"/></clipPath>
+    <marker id="arrC" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#64748B"/></marker>
+
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: radar 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      @keyframes radar { 0% { transform: scale(0.8); opacity: 0.9; } 70% { transform: scale(2.4); opacity: 0; } 100% { transform: scale(2.4); opacity: 0; } }
+
+      .live-dot { animation: breathe 2.2s ease-in-out infinite; }
+      @keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+
+      .flow-line { stroke-dasharray: 5 5; animation: dashFlow 1.4s linear infinite; }
+      @keyframes dashFlow { from { stroke-dashoffset: 20; } to { stroke-dashoffset: 0; } }
+
+      .cursor-blink { animation: blink 1.1s steps(2, start) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+
+      .cta-btn { transition: opacity 0.2s ease; }
+      a:hover .cta-btn { opacity: 0.92; }
+
+      /* 8s loop: a change travels through the four cards and the CI chips */
+      .lit8 { opacity: 0; animation: lit8 8s ease-in-out infinite; }
+      @keyframes lit8 { 0% { opacity: 0; } 5% { opacity: .17; } 14% { opacity: 0; } 100% { opacity: 0; } }
+      .chip-lit { opacity: 0; animation: chiplit 8s ease-in-out infinite; }
+      @keyframes chiplit { 0% { opacity: 0; } 5% { opacity: .4; } 14% { opacity: 0; } 100% { opacity: 0; } }
+      .chk { opacity: 0; animation: chk 8s ease-in-out infinite; }
+      @keyframes chk { 0%,4% { opacity: 0; } 9%,55% { opacity: 1; } 70%,100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <a href="https://github.com/Ashish-6-24/terraform-aws-multi-env-infrastructure" xlink:href="https://github.com/Ashish-6-24/terraform-aws-multi-env-infrastructure" target="_blank" rel="noopener noreferrer" style="cursor: pointer;">
+    <g clip-path="url(#outerClip)">
+      <!-- Background -->
+      <rect x="0" y="0" width="1200" height="412" fill="url(#bgGrad)"/>
+      <rect x="0" y="0" width="1200" height="412" fill="url(#dotGrid)"/>
+      <rect x="0" y="0" width="1200" height="412" fill="url(#glowLeft)"/>
+      <rect x="0" y="0" width="1200" height="412" fill="url(#glowRight)"/>
+
+      <!-- Top accent bar + moving shine -->
+      <rect x="0" y="0" width="1200" height="4" fill="url(#topAccent)"/>
+      <rect y="0" width="200" height="4" fill="url(#shine)">
+        <animate attributeName="x" values="-200;1200" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="0.75" y="0.75" width="1198.5" height="410.5" rx="17.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+      <!-- ================= HEADER ================= -->
+      <g transform="translate(36, 26)">
+        <rect x="0" y="0" width="54" height="54" rx="14" fill="#111C33" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1.2"/>
+        <polygon points="15,13 26,19.5 26,31.5 15,25" fill="#818CF8" fill-opacity="0.85"/>
+        <polygon points="28,20.5 39,14 39,26 28,32.5" fill="#38BDF8" fill-opacity="0.85"/>
+        <polygon points="28,34.5 39,28 39,40 28,46.5" fill="#10B981" fill-opacity="0.85"/>
+      </g>
+
+      <text x="106" y="56" class="sans" font-size="26" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Terraform AWS Multi-Env</text>
+
+      <g transform="translate(442, 34)">
+        <rect x="0" y="0" width="234" height="26" rx="13" fill="#1E1B4B" fill-opacity="0.85" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1"/>
+        <circle cx="15" cy="13" r="4.2" fill="#818CF8" class="pulse-ring"/>
+        <circle cx="15" cy="13" r="3.6" fill="#A5B4FC" class="live-dot"/>
+        <text x="27" y="17" class="mono" font-size="11" font-weight="700" fill="#C7D2FE" letter-spacing="0.4">3 WORKSPACES · S3 LOCK</text>
+      </g>
+
+      <text x="106" y="79" class="sans" font-size="12.5" font-weight="500" fill="#94A3B8">One reusable AWS IaC codebase for dev, stg &amp; prod · Modular EC2, S3 &amp; DynamoDB · Native terraform test CI</text>
+
+      <!-- CTA -->
+      <g class="cta-btn" transform="translate(838, 29)">
+        <rect x="0" y="0" width="326" height="48" rx="12" fill="url(#ctaGrad)"/>
+        <rect x="1" y="1" width="324" height="46" rx="11" fill="#0B1120" fill-opacity="0.14"/>
+        <path transform="translate(16, 13) scale(0.92)" fill="#FFFFFF" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+        <text x="48" y="21" class="sans" font-size="13" font-weight="700" fill="#FFFFFF">Open GitHub Repository</text>
+        <text x="48" y="37" class="mono" font-size="10.2" font-weight="500" fill="#E0F2FE">terraform-aws-multi-env-infrastructure</text>
+        <text x="298" y="30" class="sans" font-size="18" font-weight="700" fill="#FFFFFF">↗</text>
+      </g>
+
+      <line x1="36" y1="98" x2="1164" y2="98" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- ================= 4 HOOK CARDS ================= -->
+      <g stroke-width="2" fill="none">
+        <line x1="296" y1="204" x2="326" y2="204" stroke="#818CF8" class="flow-line"/>
+        <polygon points="324,199 332,204 324,209" fill="#818CF8"/>
+        <line x1="588" y1="204" x2="618" y2="204" stroke="#38BDF8" class="flow-line"/>
+        <polygon points="616,199 624,204 616,209" fill="#38BDF8"/>
+        <line x1="880" y1="204" x2="910" y2="204" stroke="#10B981" class="flow-line"/>
+        <polygon points="908,199 916,204 908,209" fill="#10B981"/>
+      </g>
+
+      <!-- the change travelling through the cards (passes behind them) -->
+      <circle r="5" cy="204" fill="#A5B4FC">
+        <animate attributeName="cx" values="36;1164" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.03;0.97;1" dur="8s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Hook 1: workspaces (selected row cycles dev -> stg -> prod) -->
+      <g transform="translate(36, 118)">
+        <rect x="0" y="0" width="260" height="172" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect class="lit8" style="animation-delay:.57s" x="0" y="0" width="260" height="172" rx="12" fill="#818CF8"/>
+        <rect x="0" y="0" width="260" height="4" rx="2" fill="#818CF8"/>
+        <rect x="8" y="62" width="244" height="22" rx="6" fill="#818CF8" fill-opacity="0.18">
+          <animate attributeName="y" values="62;85;108" keyTimes="0;0.3333;0.6667" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+        </rect>
+        <text x="16" y="27" class="mono" font-size="10.5" font-weight="700" fill="#A5B4FC" letter-spacing="0.6">01 · WORKSPACE ISOLATION</text>
+        <text x="16" y="51" class="sans" font-size="15" font-weight="800" fill="#F8FAFC">dev · stg · prod Scaling</text>
+        <text x="16" y="78" class="mono" font-size="11.5" fill="#CBD5E1">dev  → 1 EC2 · 1 S3 · 1 DDB</text>
+        <text x="16" y="101" class="mono" font-size="11.5" fill="#CBD5E1">stg  → 2 EC2 · 2 S3 · 2 DDB</text>
+        <text x="16" y="124" class="mono" font-size="11.5" fill="#E0E7FF" font-weight="700">prod → 4 EC2 · 3 S3 · 2 DDB</text>
+        <text x="16" y="152" class="sans" font-size="11" fill="#94A3B8">Driven dynamically via locals.tf</text>
+      </g>
+
+      <!-- Hook 2: modules -->
+      <g transform="translate(328, 118)">
+        <rect x="0" y="0" width="260" height="172" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect class="lit8" style="animation-delay:2.64s" x="0" y="0" width="260" height="172" rx="12" fill="#38BDF8"/>
+        <rect x="0" y="0" width="260" height="4" rx="2" fill="#38BDF8"/>
+        <text x="16" y="27" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="0.6">02 · MODULAR AWS IaC</text>
+        <text x="16" y="51" class="sans" font-size="15" font-weight="800" fill="#F8FAFC">3 Reusable Modules</text>
+        <text x="16" y="78" class="sans" font-size="12" fill="#CBD5E1">• modules/ec2 (compute &amp; outputs)</text>
+        <text x="16" y="101" class="sans" font-size="12" fill="#CBD5E1">• modules/s3 (app storage buckets)</text>
+        <text x="16" y="124" class="sans" font-size="12" fill="#CBD5E1">• modules/dynamodb (NoSQL tables)</text>
+        <text x="16" y="152" class="sans" font-size="11" fill="#94A3B8">Zero copy-paste drift across envs</text>
+      </g>
+
+      <!-- Hook 3: state locking (padlock clicks shut) -->
+      <g transform="translate(620, 118)">
+        <rect x="0" y="0" width="260" height="172" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect class="lit8" style="animation-delay:4.71s" x="0" y="0" width="260" height="172" rx="12" fill="#10B981"/>
+        <rect x="0" y="0" width="260" height="4" rx="2" fill="#10B981"/>
+        <g transform="translate(230, 14)">
+          <path d="M2,8 V5 a5,5 0 0 1 10,0 V8" fill="none" stroke="#34D399" stroke-width="1.8" stroke-linecap="round">
+            <animateTransform attributeName="transform" type="translate" values="0 -3;0 -3;0 0;0 0" keyTimes="0;0.4;0.5;1" dur="4s" repeatCount="indefinite"/>
+          </path>
+          <rect x="0" y="8" width="14" height="11" rx="2.5" fill="#34D399"/>
+        </g>
+        <text x="16" y="27" class="mono" font-size="10.5" font-weight="700" fill="#34D399" letter-spacing="0.6">03 · MODERN REMOTE STATE</text>
+        <text x="16" y="51" class="sans" font-size="15" font-weight="800" fill="#F8FAFC">Native S3 Lockfile</text>
+        <text x="16" y="78" class="sans" font-size="12" fill="#CBD5E1">• S3 backend with encrypt = true</text>
+        <text x="16" y="101" class="sans" font-size="12" fill="#CBD5E1">• use_lockfile = true (native lock)</text>
+        <text x="16" y="124" class="sans" font-size="12" fill="#CBD5E1">• Isolated env/&lt;ws&gt;/terraform.tfstate</text>
+        <text x="16" y="152" class="sans" font-size="11" fill="#94A3B8">Terraform ≥ 1.6 · AWS Provider ~&gt; 6.0</text>
+      </g>
+
+      <!-- Hook 4: CI -->
+      <g transform="translate(912, 118)">
+        <rect x="0" y="0" width="252" height="172" rx="12" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1.2"/>
+        <rect class="lit8" style="animation-delay:6.75s" x="0" y="0" width="252" height="172" rx="12" fill="#F59E0B"/>
+        <rect x="0" y="0" width="252" height="4" rx="2" fill="#F59E0B"/>
+        <text x="16" y="27" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24" letter-spacing="0.6">04 · AUTOMATED QUALITY</text>
+        <text x="16" y="51" class="sans" font-size="15" font-weight="800" fill="#F8FAFC">GitHub Actions + Tests</text>
+        <text x="16" y="78" class="sans" font-size="12" fill="#CBD5E1">• fmt → init → validate pipeline</text>
+        <text x="16" y="101" class="sans" font-size="12" fill="#CBD5E1">• Native terraform test assertions</text>
+        <text x="16" y="124" class="sans" font-size="12" fill="#CBD5E1">• Plan-only CI (no blind auto-apply)</text>
+        <text x="16" y="152" class="sans" font-size="11" fill="#94A3B8">Runs on PRs &amp; pushes to main</text>
+      </g>
+
+      <!-- ================= CI FLOW STRIP ================= -->
+      <text x="36" y="323" class="mono" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="1">CI ON EVERY PR</text>
+
+      <g stroke="#64748B" stroke-width="1.5" fill="none">
+        <line class="flow-line" x1="322" y1="319" x2="348" y2="319" marker-end="url(#arrC)"/>
+        <line class="flow-line" x1="492" y1="319" x2="518" y2="319" marker-end="url(#arrC)"/>
+        <line class="flow-line" x1="662" y1="319" x2="688" y2="319" marker-end="url(#arrC)"/>
+        <line class="flow-line" x1="832" y1="319" x2="858" y2="319" marker-end="url(#arrC)"/>
+      </g>
+
+      <!-- chip 1: fmt -->
+      <g>
+        <rect x="180" y="304" width="140" height="30" rx="15" fill="#0F172A" stroke="#F59E0B" stroke-opacity=".6"/>
+        <rect class="chip-lit" style="animation-delay:.3s" x="180" y="304" width="140" height="30" rx="15" fill="#F59E0B"/>
+        <path class="chk" style="animation-delay:.3s" d="M298,318 l3.5,3.5 l7,-8" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="242" y="323" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#E2E8F0">fmt -check</text>
+      </g>
+      <!-- chip 2: init -->
+      <g>
+        <rect x="350" y="304" width="140" height="30" rx="15" fill="#0F172A" stroke="#F59E0B" stroke-opacity=".6"/>
+        <rect class="chip-lit" style="animation-delay:1.5s" x="350" y="304" width="140" height="30" rx="15" fill="#F59E0B"/>
+        <path class="chk" style="animation-delay:1.5s" d="M468,318 l3.5,3.5 l7,-8" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="412" y="323" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#E2E8F0">init</text>
+      </g>
+      <!-- chip 3: validate -->
+      <g>
+        <rect x="520" y="304" width="140" height="30" rx="15" fill="#0F172A" stroke="#F59E0B" stroke-opacity=".6"/>
+        <rect class="chip-lit" style="animation-delay:2.7s" x="520" y="304" width="140" height="30" rx="15" fill="#F59E0B"/>
+        <path class="chk" style="animation-delay:2.7s" d="M638,318 l3.5,3.5 l7,-8" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="582" y="323" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#E2E8F0">validate</text>
+      </g>
+      <!-- chip 4: terraform test -->
+      <g>
+        <rect x="690" y="304" width="140" height="30" rx="15" fill="#0F172A" stroke="#10B981" stroke-opacity=".7"/>
+        <rect class="chip-lit" style="animation-delay:3.9s" x="690" y="304" width="140" height="30" rx="15" fill="#10B981"/>
+        <path class="chk" style="animation-delay:3.9s" d="M808,318 l3.5,3.5 l7,-8" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="752" y="323" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#E2E8F0">terraform test</text>
+      </g>
+      <!-- chip 5: plan -->
+      <g>
+        <rect x="860" y="304" width="140" height="30" rx="15" fill="#0F172A" stroke="#818CF8" stroke-opacity=".7"/>
+        <rect class="chip-lit" style="animation-delay:5.1s" x="860" y="304" width="140" height="30" rx="15" fill="#818CF8"/>
+        <path class="chk" style="animation-delay:5.1s" d="M978,318 l3.5,3.5 l7,-8" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="922" y="323" class="mono" font-size="12" font-weight="600" text-anchor="middle" fill="#E2E8F0">plan only</text>
+      </g>
+      <text x="1018" y="323" class="sans" font-size="11.5" font-weight="700" fill="#FBBF24">No blind auto-apply</text>
+
+      <!-- ================= TERMINAL BAR ================= -->
+      <g transform="translate(36, 352)">
+        <rect x="0" y="0" width="1128" height="46" rx="10" fill="#060A12" stroke="#1E293B" stroke-width="1.2"/>
+        <circle cx="20" cy="23" r="4" fill="#10B981" class="live-dot"/>
+        <text x="34" y="27" class="mono" font-size="12" font-weight="600" fill="#818CF8">$</text>
+        <!-- workspace name cycles dev / stg / prod -->
+        <text x="48" y="27" class="mono" font-size="12" fill="#E2E8F0">terraform workspace select dev &amp;&amp; terraform test
+          <animate attributeName="opacity" values="1;0;0" keyTimes="0;0.3333;0.6667" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+        </text>
+        <text x="48" y="27" class="mono" font-size="12" fill="#E2E8F0" opacity="0">terraform workspace select stg &amp;&amp; terraform test
+          <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3333;0.6667" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+        </text>
+        <text x="48" y="27" class="mono" font-size="12" fill="#E2E8F0" opacity="0">terraform workspace select prod &amp;&amp; terraform test
+          <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3333;0.6667" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
+        </text>
+        <text x="418" y="27" class="mono" font-size="12" fill="#475569">▸</text>
+        <text x="436" y="27" class="mono" font-size="12" font-weight="700" fill="#34D399">dev / stg / prod verified</text>
+        <text x="630" y="27" class="mono" font-size="12" fill="#475569">│</text>
+        <text x="646" y="27" class="mono" font-size="12" fill="#38BDF8">S3 use_lockfile = true</text>
+        <rect x="814" y="16" width="7" height="14" rx="1" fill="#818CF8" class="cursor-blink"/>
+        <text x="1112" y="27" text-anchor="end" class="sans" font-size="11.5" font-weight="600" fill="#94A3B8">Click anywhere to open GitHub repo ↗</text>
+      </g>
+    </g>
+  </a>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0ZjU3ODMzNi1mYTNmLTQ3ZmMtYTMyMi0yNjk4ZGRhYWNhNWUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKw/ZgcrpJ5erUJyXQHlw2QAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3ZmZjOGEwMi03MGMxLTQ4ZDEtYjE4Ny0yZmEwNmMxMmVhNWZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoFNTkz/SHcWTvOxX2YzpX8QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggqHNpuujOYirbr4Q4bbRkqpLXFiIYaSvRdarBQixn4IikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIaZicPiec/o7QUb05IL7U4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINRvBZmWIDYXtJL0hMKyUFWr/JCz+LnrZ46Hhq7txZ6EZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GU7KZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRmNTc4MzM2LWZhM2YtNDdmYy1hMzIyLTI2OThkZGFhY2E1ZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjhlMjQ3OTdhLWEyZDEtNDFmNi1hNWEzLWM4OTNmMjExZGY3MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCoc2m66M5iKtuvhDhttGSqktcWIhhpK9F1qsFCLGfgiKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggnuwoadpxwX8gp41OBG9iBKJJa7MQ1ec/Sq1e3PSVxuGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg4nJFa6RSMclfLYIfRhKkZoZmVdW0KAC7gV3ftgyMTiZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGi1DQoCFjrcIop0cepHCono+hkx06McNMmDWOv/4fJbn8pbr2xqYhGmpo9ByycMkAvNHfmCKQ3R+ZXYXA4P6UQ=</c2pa:manifest></metadata></svg>
