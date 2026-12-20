@@ -43,17 +43,27 @@ I'm a Nepal-based **DevOps / Cloud Engineer** who builds the path from `git push
 
 ---
 
+
 ## 📌 Featured Projects
 
 <a href="https://github.com/Ashish-6-24/jorvanta">
-  <img src="assests/jorvanta-showcase-live.svg" alt="Jorvanta: cloud-native banking platform with on-cluster AI on Amazon EKS. Click to open the repository." width="100%" />
+  <img
+    src="./assests/project-jorvanta.svg"
+    alt="Jorvanta - Cloud-native banking platform with on-cluster AI on Amazon EKS. Click to explore the repository."
+    width="100%"
+  />
 </a>
 
 <a href="https://github.com/Ashish-6-24/terraform-aws-multi-env-infrastructure">
-  <img src="assests/terraform-multi-env-showcase-live.svg" alt="Terraform AWS multi-environment infrastructure. Click to open the repository." width="100%" />
+  <img
+    src="./assests/project-terraform-multi-env.svg"
+    alt="Terraform AWS multi-environment infrastructure. Click to explore the repository."
+    width="100%"
+  />
 </a>
 
 ---
+
 
 ## 📊 GitHub Statistics
 
