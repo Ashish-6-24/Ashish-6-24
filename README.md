@@ -4,12 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashish%20Subedi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashishsubedi04/)
 [![Gmail](https://img.shields.io/badge/Gmail-Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=subediashish222@gmail.com&su=Hello%20Ashish)
-[![Explore Projects](https://img.shields.io/badge/Explore_Projects-2EA1FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ashish-6-24/90DaysOfDevOps)
-
-![Followers](https://img.shields.io/github/followers/Ashish-6-24?style=for-the-badge&logo=github&label=Followers&color=2EA1FF)
-![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAshish-6-24&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=2EA1FF)
-
-[![Profile views](https://komarev.com/ghpvc/?username=Ashish-6-24&label=Profile%20Views&color=2EA1FF&style=flat)](https://github.com/Ashish-6-24)
+[![Explore Projects](https://img.shields.io/badge/Explore_Projects-2EA1FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ashish-6-24?tab=repositories)
 
 </div>
 
@@ -17,13 +12,18 @@
 
 ## 🚀 About Me
 
-I'm a **DevOps Engineer/Cloud Engineer** focused on **Cloud, Infrastructure, Automation and Reliability**. I'm building my skills through hands-on labs, troubleshooting, scripting, and real-world DevOps projects while documenting my journey in public.
+I'm a Nepal-based **DevOps / Cloud Engineer** who builds the path from `git push` to a running, monitored service: infrastructure as code, secure CI/CD and GitOps delivery on Kubernetes. I build systems that are **repeatable, observable and safe to change**.
 
-- Currently working on **#90DaysOfDevOps**, Linux/Bash automation, cloud labs, and CI/CD practice
-- Building practical skills across Linux, Networking, Git, Python, Docker and AWS
-- Currently developing deeper hands-on experience with Terraform, Kubernetes, GitHub Actions, and Observability
-- I enjoy understanding how systems work, how they fail and how to troubleshoot and improve them
-- Actively learning about emerging technologies and best practices
+| What I do | How |
+|---|---|
+| 🔄 **Automate delivery** | GitHub Actions pipelines with security gates (Gitleaks, Semgrep, Trivy, Hadolint, SonarQube), keyless Cosign image signing, Argo CD GitOps and Argo Rollouts canary releases |
+| 📦 **Containerize & orchestrate** | Docker and Kubernetes workloads on Amazon EKS, packaged with Helm |
+| ☁️ **Build on AWS** | EKS, 3-AZ VPC with private nodes, IAM Pod Identity, Secrets Manager, EC2, S3 and DynamoDB |
+| 🏗️ **Codify infrastructure** | Terraform with reusable modules, dev/stg/prod workspaces, encrypted S3 remote state with native locking and `terraform test` in CI |
+| 📈 **Observe everything** | Prometheus, Grafana, Loki, Tempo and OpenTelemetry with SLO-based alerting (Sloth) |
+| 🤖 **Run AI on-cluster** | A self-hosted LLM (Ollama) deployed inside the cluster next to the application backend |
+
+🎯 **Currently:** seeking full-time entry-level DevOps, Cloud and SRE roles where I can own pipelines, infrastructure and reliability in production.
 
 ---
 
@@ -45,15 +45,13 @@ I'm a **DevOps Engineer/Cloud Engineer** focused on **Cloud, Infrastructure, Aut
 
 ## 📌 Featured Projects
 
-### 🚀 90 Days of DevOps ( Ongoing Progress )
+<a href="https://github.com/Ashish-6-24/jorvanta">
+  <img src="assests/jorvanta-showcase-live.svg" alt="Jorvanta: cloud-native banking platform with on-cluster AI on Amazon EKS. Click to open the repository." width="100%" />
+</a>
 
-> A hands-on DevOps engineering journey focused on **building, breaking, troubleshooting, documenting, and improving systems** from Linux and networking fundamentals toward cloud, automation, CI/CD, and Kubernetes.
-
-- **Git reliability:** Reproduced merge/rebase conflicts and recovery scenarios → applied reset, revert, stash, and cherry-pick → documented safer Git recovery patterns.
-- **GitHub operations:** Diagnosed a GitHub Actions `404` caused by using the workflow ID instead of the run ID → corrected the CLI workflow → documented the failure and fix.
-- **Operational mindset:** Moving beyond happy-path labs toward **failure-driven experiments, troubleshooting, and measurable improvements** as the journey progresses.
-
-🔗 [Explore 90 Days of DevOps](https://github.com/Ashish-6-24/90DaysOfDevOps)
+<a href="https://github.com/Ashish-6-24/terraform-aws-multi-env-infrastructure">
+  <img src="assests/terraform-multi-env-showcase-live.svg" alt="Terraform AWS multi-environment infrastructure. Click to open the repository." width="100%" />
+</a>
 
 ---
 
@@ -61,32 +59,16 @@ I'm a **DevOps Engineer/Cloud Engineer** focused on **Cloud, Infrastructure, Aut
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/Ashish-6-24?style=for-the-badge&logo=github&label=Followers&color=2EA1FF)
-![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAshish-6-24&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=2EA1FF)
-
 <img src="https://streak-stats.demolab.com?user=Ashish-6-24&theme=tokyonight&hide_border=true&mode=weekly" alt="Ashish's GitHub Streak" />
 
 </div>
 
 ---
 
-## 💼 Open To Immediate Opportunities
+<div align="center">
 
-I'm interested in opportunities related to:
+Interested in cloud platforms, infrastructure automation or reliability engineering?
 
-- Associate DevOps Engineer
-- DevOps Engineer I
-- Entry-level Site Reliability Engineer
-- Cloud Support Engineer
-- Build and Release Engineer
-- Entry-level Platform Engineer
-- Entry-level Infrastructure Engineer
-
-I'm especially interested in environments where I can contribute to real engineering work, learn from experienced engineers, and grow with the teams.
-
-Open to **full-time DevOps opportunities**.
-
----
-⭐ *"Learn → Build → Break → Troubleshoot → Document → Automate"*
+[Let's connect on LinkedIn](https://www.linkedin.com/in/ashishsubedi04/) · [Get in touch by email](mailto:subediashish222@gmail.com?subject=Hello%20Ashish)
 
 </div>
