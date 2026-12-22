@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-I'm a Nepal-based **DevOps / Cloud Engineer** who builds the path from `git push` to a running, monitored service: infrastructure as code, secure CI/CD and GitOps delivery on Kubernetes. I build systems that are **repeatable, observable and safe to change**.
+I'm a Nepali **DevOps / Cloud Engineer** who builds the path from `git push` to a running, monitored service: infrastructure as code, secure CI/CD and GitOps delivery on Kubernetes. I build systems that are **repeatable, observable and safe to change**.
 
 | What I do | How |
 |---|---|
