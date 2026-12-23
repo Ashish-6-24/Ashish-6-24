@@ -16,12 +16,12 @@ I'm a Nepali **DevOps / Cloud Engineer** who builds the path from `git push` to 
 
 | What I do | How |
 |---|---|
-| 🔄 **Automate delivery** | GitHub Actions pipelines with security gates (Gitleaks, Semgrep, Trivy, Hadolint, SonarQube), keyless Cosign image signing, Argo CD GitOps and Argo Rollouts canary releases |
-| 📦 **Containerize & orchestrate** | Docker and Kubernetes workloads on Amazon EKS, packaged with Helm |
-| ☁️ **Build on AWS** | EKS, 3-AZ VPC with private nodes, IAM Pod Identity, Secrets Manager, EC2, S3 and DynamoDB |
-| 🏗️ **Codify infrastructure** | Terraform with reusable modules, dev/stg/prod workspaces, encrypted S3 remote state with native locking and `terraform test` in CI |
-| 📈 **Observe everything** | Prometheus, Grafana, Loki, Tempo and OpenTelemetry with SLO-based alerting (Sloth) |
-| 🤖 **Run AI on-cluster** | A self-hosted LLM (Ollama) deployed inside the cluster next to the application backend |
+| **Automate delivery** | GitHub Actions pipelines with security gates (Gitleaks, Semgrep, Trivy, Hadolint, SonarQube), keyless Cosign image signing, Argo CD GitOps and Argo Rollouts canary releases |
+| **Containerize & orchestrate** | Docker and Kubernetes workloads on Amazon EKS, packaged with Helm |
+| **Build on AWS** | EKS, 3-AZ VPC with private nodes, IAM Pod Identity, Secrets Manager, EC2, S3 and DynamoDB |
+| **Codify infrastructure** | Terraform with reusable modules, dev/stg/prod workspaces, encrypted S3 remote state with native locking and `terraform test` in CI |
+| **Observe everything** | Prometheus, Grafana, Loki, Tempo and OpenTelemetry with SLO-based alerting (Sloth) |
+| **Run AI on-cluster** | A self-hosted LLM (Ollama) deployed inside the cluster next to the application backend |
 
 🎯 **Currently:** seeking full-time entry-level DevOps, Cloud and SRE roles where I can own pipelines, infrastructure and reliability in production.
 
