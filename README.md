@@ -10,7 +10,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 I'm a Nepali **DevOps / Cloud Engineer** who builds the path from `git push` to a running, monitored service: infrastructure as code, secure CI/CD and GitOps delivery on Kubernetes. I build systems that are **repeatable, observable and safe to change**.
 
@@ -44,23 +44,17 @@ I'm a Nepali **DevOps / Cloud Engineer** who builds the path from `git push` to 
 ---
 
 
-## 📌 Featured Projects
+## Featured Projects
 
-<a href="https://github.com/Ashish-6-24/jorvanta">
-  <img
-    src="./assests/project-jorvanta.svg"
-    alt="Jorvanta - Cloud-native banking platform with on-cluster AI on Amazon EKS. Click to explore the repository."
-    width="100%"
-  />
-</a>
+- **[jorvanta](https://github.com/Ashish-6-24/jorvanta)** - Cloud-native banking app with an on-cluster Ollama AI chatbot, deployed on Amazon EKS with Terraform, Helm, Argo CD and GitHub Actions DevSecOps.
+- *What I fixed:* Ordered Envoy Gateway ahead of `cert-manager` using Argo CD sync waves (`-3` / `-2`), synced missing Grafana `admin-user` secret via External Secrets
+Operator, filtered `/actuator/*` noise from Tempo traces, and resolved Trivy/Cosign CI failures .
+- **[terraform-aws-multi-env-infrastructure](https://github.com/Ashish-6-24/terraform-aws-multi-env-infrastructure)** - Single Terraform codebase for `dev`, `stg` and `prod` on AWS using workspaces, reusable `ec2` / `s3` / `dynamodb` modules and S3 native locking (`use_lockfile = true`).
+    
+- **[aws-server-health-monitoring](https://github.com/Ashish-6-24/aws-server-health-monitoring)** - EC2 health monitoring and alerting using Bash, Python, Lambda, CloudWatch, SNS and S3.
 
-<a href="https://github.com/Ashish-6-24/terraform-aws-multi-env-infrastructure">
-  <img
-    src="./assests/project-terraform-multi-env.svg"
-    alt="Terraform AWS multi-environment infrastructure. Click to explore the repository."
-    width="100%"
-  />
-</a>
+    ---
+
 
 ---
 
